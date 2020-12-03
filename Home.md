@@ -23,8 +23,3 @@ API call with `postman` comes in handy when working with most of APIs. But, what
 - [Contribution guidelines](https://github.com/hkarthik7/azure-devops-java-sdk/blob/main/.github/CONTRIBUTING.md)
 - [Issue/bug template](https://github.com/hkarthik7/azure-devops-java-sdk/blob/main/.github/ISSUE_TEMPLATE.md)
 - [Pull request template](https://github.com/hkarthik7/azure-devops-java-sdk/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
-
-## Test Results
-
-[![Test Results](https://github.com/hkarthik7/azure-devops-java-sdk/blob/main/.github/screencaptures/tests.PNG)]
-
