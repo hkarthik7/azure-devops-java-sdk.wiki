@@ -19,6 +19,7 @@ API call with `postman` comes in handy when working with most of APIs. But, what
 | com.fasterxml.jackson.core | 11 or higher |
 
 - [Documentation](https://hkarthik7.github.io/azd-docs/)
+- [Read the docs](https://azure-devops-java-sdk-docs.readthedocs.io/en/latest/)
 - [Download library](https://github.com/hkarthik7/azure-devops-java-sdk/releases)
 - [Contribution guidelines](https://github.com/hkarthik7/azure-devops-java-sdk/blob/main/.github/CONTRIBUTING.md)
 - [Issue/bug template](https://github.com/hkarthik7/azure-devops-java-sdk/blob/main/.github/ISSUE_TEMPLATE.md)
