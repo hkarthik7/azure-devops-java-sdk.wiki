@@ -1,6 +1,6 @@
 # Welcome to the azure-devops-java-sdk wiki!
 
-**azd** is a java library to manage **Azure DevOps** API on ease. Get all possible resource details from **Azure DevOps** for your organization using **azd** module. **azd** provides functionality for managing significant service in **Azure DevOps** which is cautiously developed to fetch details in granular level.
+**azd** is a java library to manage **Azure DevOps** API with ease. Get all possible resource details from **Azure DevOps** for your organization using **azd** module. **azd** provides functionality for managing significant service in **Azure DevOps** which is cautiously developed to fetch details in granular level.
 
 Examples can be viewed in [examples folder](https://github.com/hkarthik7/azure-devops-java-sdk/tree/main/examples).
 
